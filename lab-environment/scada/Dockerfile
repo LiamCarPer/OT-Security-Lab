@@ -1,5 +1,5 @@
 # One-shot Scada-LTS provisioner: creates Modbus/TCP datasources + datapoints
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache curl jq \
     && adduser -D -u 10001 prov
