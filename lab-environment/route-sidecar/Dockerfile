@@ -5,7 +5,7 @@
 #
 # checkov:skip=CKV_DOCKER_3:Root is required to add the route in the shared
 #   network namespace (CAP_NET_ADMIN); it runs no other workload.
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache iproute2
 
